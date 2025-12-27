@@ -46,4 +46,3 @@ function calculateSimple() {
     
     document.getElementById('total-simple').textContent ="₹"+amount;
 }
-
