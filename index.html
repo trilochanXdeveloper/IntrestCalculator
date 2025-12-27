@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interest Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interest Calculator</h1>
+
+  <div class="calculator-container">
+    <!-- Compound Interest Calculator -->
+    <form class="calculator-form">
+      <h2>Compound Interest</h2>
+      
+      <label for="principal-compound">Principal Amount: </label>
+      <input type="number" id="principal-compound">
+
+      <label for="rate-compound">Interest Rate: </label>
+      <input type="number" id="rate-compound">
+
+      <label for="years-compound">Years: </label>
+      <input type="number" id="years-compound">
+
+      <button type="button" onclick="calculateCompound()">Calculate</button>
+
+      <p class="total">Total: <span id="total-compound">₹0.00</span></p>
+    </form>
+
+    <!-- Simple Interest Calculator -->
+    <form class="calculator-form">
+      <h2>Simple Interest</h2>
+      
+      <label for="principal-simple">Principal Amount: </label>
+      <input type="number" id="principal-simple">
+
+      <label for="rate-simple">Interest Rate: </label>
+      <input type="number" id="rate-simple">
+
+      <label for="years-simple">Years: </label>
+      <input type="number" id="years-simple">
+
+      <button type="button" onclick="calculateSimple()">Calculate</button>
+
+      <p class="total">Total: <span id="total-simple">₹0.00</span></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
